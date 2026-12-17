@@ -1,7 +1,7 @@
-[Versión 0.7.2]: #
+[Versión 0.7.3]: #
 # modoEstudio - Notificaciones periódicas para mirar lejos y mantener la salud de los ojos
 
-Se trata de un script que envia notificaciones mediante notify-send (libnotify-bin) cada 15 minutos para recordar mirar lejos unos segundos. Esto evitará la fatiga en los ojos, reducirá el dolor de cabeza y retrasará el deterioro natura de la vista con los años.
+Se trata de un script que envia notificaciones mediante notify-send (libnotify-bin) cada 15 minutos para recordar mirar lejos unos segundos. Esto evitará la fatiga visual, reducirá el dolor de cabeza y retrasará el deterioro natural de la vista con los años.
 
 ---
 ## Estado del proyecto
